@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 616037f0f927ecf44a38e9abc4778ceb, type: 3}
+  m_Name: 500_Thaloryn
+  m_EditorClassIdentifier: Assembly-CSharp::Zyramon.Data.ZyramonSpeciesData
+  speciesId: thaloryn
+  displayName: Thaloryn
+  vietnameseAnimal: "C\xE1 voi"
+  element: 1
+  role: 2
+  legendary: 1
+  avatarSprite: {fileID: 21300000, guid: 30ce1cb31f575db4580dc3456d69451e, type: 3}
+  playerSprite: {fileID: 21300000, guid: 3e74ed3d287efa04ab657fdae9f991b5, type: 3}
+  enemySprite: {fileID: 21300000, guid: 9569a4e1b9e156b4ba834dff0890f5e1, type: 3}
+  maxHPAtLevel10: 220
+  skills:
+  - nameEnglish: Tail Whip
+    nameVietnamese: "Qu\u1EA5t \u0110u\xF4i"
+    icon: {fileID: 21300000, guid: 2059270c7493d9b45b91dd275b5a3bed, type: 3}
+    element: 3
+    unlockLevel: 1
+    maxDamageAtLevel10: 17
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Wave Splash
+    nameVietnamese: "S\xF3ng V\u1ED7"
+    icon: {fileID: 21300000, guid: 5cc988529399b5e43a114177b5636dec, type: 3}
+    element: 1
+    unlockLevel: 2
+    maxDamageAtLevel10: 21
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Ocean Quake
+    nameVietnamese: "H\u1EA3i Ch\u1EA5n"
+    icon: {fileID: 21300000, guid: cfe7d6484f561c545be5638a096a6d0c, type: 3}
+    element: 1
+    unlockLevel: 4
+    maxDamageAtLevel10: 25
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Great Deluge
+    nameVietnamese: "\u0110\u1EA1i H\u1ED3ng Th\u1EE7y"
+    icon: {fileID: 21300000, guid: 6632a96a3ba3e9c4cb0a77557bdaf592, type: 3}
+    element: 1
+    unlockLevel: 7
+    maxDamageAtLevel10: 32
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.

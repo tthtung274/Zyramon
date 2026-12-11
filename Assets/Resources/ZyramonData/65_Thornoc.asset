@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 616037f0f927ecf44a38e9abc4778ceb, type: 3}
+  m_Name: 65_Thornoc
+  m_EditorClassIdentifier: Assembly-CSharp::Zyramon.Data.ZyramonSpeciesData
+  speciesId: thornoc
+  displayName: Thornoc
+  vietnameseAnimal: "T\xEA gi\xE1c"
+  element: 2
+  role: 2
+  legendary: 0
+  avatarSprite: {fileID: 21300000, guid: a83f4c9c99b40174e97ac579f519cb11, type: 3}
+  playerSprite: {fileID: 21300000, guid: dd3f2ebfa37da6845ab46926fbadb0d8, type: 3}
+  enemySprite: {fileID: 21300000, guid: 3dfa44b9db86acc4f8b779e896e55e04, type: 3}
+  maxHPAtLevel10: 165
+  skills:
+  - nameEnglish: Tackle
+    nameVietnamese: "H\xFAc"
+    icon: {fileID: 21300000, guid: db86673f1071da84db37a6e2388a95e9, type: 3}
+    element: 3
+    unlockLevel: 1
+    maxDamageAtLevel10: 15
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Thorn Shot
+    nameVietnamese: "Gai Nh\u1ECDn"
+    icon: {fileID: 21300000, guid: d8eb4df33abbdff4eb5c4052f3b8bc8f, type: 3}
+    element: 2
+    unlockLevel: 2
+    maxDamageAtLevel10: 18
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Thorn Dust
+    nameVietnamese: "B\u1EE5i Gai"
+    icon: {fileID: 21300000, guid: af67f897862888d489e5e6e81a95f1f3, type: 3}
+    element: 2
+    unlockLevel: 4
+    maxDamageAtLevel10: 0
+    effect: 3
+    effectPercent: 100
+    effectDescription: Opponent's next attempted attack is guaranteed to miss (no
+      damage).
+  - nameEnglish: Thorn Rampage
+    nameVietnamese: "T\xEA Gi\xE1c Gai"
+    icon: {fileID: 21300000, guid: e93a55d1eeafe5a4e8703d594bc42fb7, type: 3}
+    element: 2
+    unlockLevel: 7
+    maxDamageAtLevel10: 27
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.

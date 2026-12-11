@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 616037f0f927ecf44a38e9abc4778ceb, type: 3}
+  m_Name: 64_Owleaf
+  m_EditorClassIdentifier: Assembly-CSharp::Zyramon.Data.ZyramonSpeciesData
+  speciesId: owleaf
+  displayName: Owleaf
+  vietnameseAnimal: "C\xFA m\xE8o"
+  element: 2
+  role: 0
+  legendary: 0
+  avatarSprite: {fileID: 21300000, guid: d8b5d3020a76f0a45bd4a9a1f97acc2c, type: 3}
+  playerSprite: {fileID: 21300000, guid: 5484dc2c9e2a38f4b96b6376a765d2f8, type: 3}
+  enemySprite: {fileID: 21300000, guid: 98851856e15b4834db0c954890d10e0d, type: 3}
+  maxHPAtLevel10: 110
+  skills:
+  - nameEnglish: Peck
+    nameVietnamese: "M\u1ED5"
+    icon: {fileID: 21300000, guid: 3f8ec1e6bb337ec4cadeea1a92bf572b, type: 3}
+    element: 3
+    unlockLevel: 1
+    maxDamageAtLevel10: 21
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Razor Leaf
+    nameVietnamese: "L\xE1 S\u1EAFc"
+    icon: {fileID: 21300000, guid: d05b57d633cc6864d8efc1404814abb9, type: 3}
+    element: 2
+    unlockLevel: 2
+    maxDamageAtLevel10: 25
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Phantom Leaves
+    nameVietnamese: "\u1EA2o Di\u1EC7p"
+    icon: {fileID: 21300000, guid: 7044876fede234f41aa3117998d4f30a, type: 3}
+    element: 2
+    unlockLevel: 4
+    maxDamageAtLevel10: 0
+    effect: 3
+    effectPercent: 100
+    effectDescription: Opponent's next attempted attack is guaranteed to miss (no
+      damage).
+  - nameEnglish: Leaf Tempest
+    nameVietnamese: "V\u0169 B\xE3o L\xE1"
+    icon: {fileID: 21300000, guid: 2d30929b4de0aa8489fd94cfb1d1f4cf, type: 3}
+    element: 2
+    unlockLevel: 7
+    maxDamageAtLevel10: 36
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.

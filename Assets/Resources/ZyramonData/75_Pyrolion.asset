@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 616037f0f927ecf44a38e9abc4778ceb, type: 3}
+  m_Name: 75_Pyrolion
+  m_EditorClassIdentifier: Assembly-CSharp::Zyramon.Data.ZyramonSpeciesData
+  speciesId: pyrolion
+  displayName: Pyrolion
+  vietnameseAnimal: "S\u01B0 t\u1EED"
+  element: 0
+  role: 0
+  legendary: 0
+  avatarSprite: {fileID: 21300000, guid: 377fffe70193a354abf57f8294f46dde, type: 3}
+  playerSprite: {fileID: 21300000, guid: 600f3129cc273ee4eba96c06e0ded666, type: 3}
+  enemySprite: {fileID: 21300000, guid: 9033f4cb1fd2b5d4c94e66951d8b3f29, type: 3}
+  maxHPAtLevel10: 125
+  skills:
+  - nameEnglish: Scratch
+    nameVietnamese: "C\xE0o"
+    icon: {fileID: 21300000, guid: cfc941b373d17264697967a57c2e5aaa, type: 3}
+    element: 3
+    unlockLevel: 1
+    maxDamageAtLevel10: 23
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Heat Wave
+    nameVietnamese: "H\u01A1i N\xF3ng"
+    icon: {fileID: 21300000, guid: a3c6cffa263c7b04b845ea81b3e2e3b2, type: 3}
+    element: 0
+    unlockLevel: 2
+    maxDamageAtLevel10: 27
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Royal Flame
+    nameVietnamese: "Uy Quy\u1EC1n"
+    icon: {fileID: 21300000, guid: 54704e3e13a46314593c9681d9277b3b, type: 3}
+    element: 0
+    unlockLevel: 4
+    maxDamageAtLevel10: 0
+    effect: 1
+    effectPercent: 30
+    effectDescription: Next damaging attack +30% damage. Not stackable.
+  - nameEnglish: Lion Inferno
+    nameVietnamese: "S\u01B0 T\u1EED H\u1ECFa"
+    icon: {fileID: 21300000, guid: a90ed40ebce253246a0f36d43155f316, type: 3}
+    element: 0
+    unlockLevel: 7
+    maxDamageAtLevel10: 39
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.

@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 616037f0f927ecf44a38e9abc4778ceb, type: 3}
+  m_Name: 55_Quaxel
+  m_EditorClassIdentifier: Assembly-CSharp::Zyramon.Data.ZyramonSpeciesData
+  speciesId: quaxel
+  displayName: Quaxel
+  vietnameseAnimal: "V\u1ECBt"
+  element: 1
+  role: 1
+  legendary: 0
+  avatarSprite: {fileID: 21300000, guid: 8c1f0ed50bed6f9499d8931469560414, type: 3}
+  playerSprite: {fileID: 21300000, guid: 22977912b2fc6a04781451c975d744b4, type: 3}
+  enemySprite: {fileID: 21300000, guid: 7628bf0990aa87749a4df14a70b39069, type: 3}
+  maxHPAtLevel10: 125
+  skills:
+  - nameEnglish: Peck
+    nameVietnamese: "M\u1ED5"
+    icon: {fileID: 21300000, guid: 3f8ec1e6bb337ec4cadeea1a92bf572b, type: 3}
+    element: 3
+    unlockLevel: 1
+    maxDamageAtLevel10: 17
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Bubble Burst
+    nameVietnamese: "Bong B\xF3ng"
+    icon: {fileID: 21300000, guid: 442b327a4eafa9d43ad567d59dd7bcb7, type: 3}
+    element: 1
+    unlockLevel: 2
+    maxDamageAtLevel10: 21
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Weakening Bubble
+    nameVietnamese: "B\u1ECDt Y\u1EBFu"
+    icon: {fileID: 21300000, guid: 5f2ffffd2ceef9d4b9e856243f12f796, type: 3}
+    element: 1
+    unlockLevel: 4
+    maxDamageAtLevel10: 0
+    effect: 2
+    effectPercent: 20
+    effectDescription: Immediately reduce CURRENT active opponent's damage by 20%.
+      Does not affect reserves. Duration to be implemented in battle logic.
+  - nameEnglish: Wave Dance
+    nameVietnamese: "V\u0169 \u0110i\u1EC7u S\xF3ng"
+    icon: {fileID: 21300000, guid: c9dab7d8fde4c8c4296d8b126f7d6bd5, type: 3}
+    element: 1
+    unlockLevel: 7
+    maxDamageAtLevel10: 31
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.

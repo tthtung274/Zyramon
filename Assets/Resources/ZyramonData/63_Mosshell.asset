@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 616037f0f927ecf44a38e9abc4778ceb, type: 3}
+  m_Name: 63_Mosshell
+  m_EditorClassIdentifier: Assembly-CSharp::Zyramon.Data.ZyramonSpeciesData
+  speciesId: mosshell
+  displayName: Mosshell
+  vietnameseAnimal: "R\xF9a"
+  element: 2
+  role: 2
+  legendary: 0
+  avatarSprite: {fileID: 21300000, guid: 0b6c6d1d81893494c9457e70bfea5fb6, type: 3}
+  playerSprite: {fileID: 21300000, guid: 141d0a7c26c509a47ad1d8ee91c7ae42, type: 3}
+  enemySprite: {fileID: 21300000, guid: 1ea75dd6c26e6114480e51643cd455ae, type: 3}
+  maxHPAtLevel10: 175
+  skills:
+  - nameEnglish: Tackle
+    nameVietnamese: "H\xFAc"
+    icon: {fileID: 21300000, guid: db86673f1071da84db37a6e2388a95e9, type: 3}
+    element: 3
+    unlockLevel: 1
+    maxDamageAtLevel10: 14
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Vine Whip
+    nameVietnamese: "D\xE2y Leo"
+    icon: {fileID: 21300000, guid: 7dac275de58903c48b9322e077ca8d43, type: 3}
+    element: 2
+    unlockLevel: 2
+    maxDamageAtLevel10: 17
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Moss Shield
+    nameVietnamese: "Mai R\xEAu"
+    icon: {fileID: 21300000, guid: ddc8551eb18272b488bfaf331efec4d1, type: 3}
+    element: 2
+    unlockLevel: 4
+    maxDamageAtLevel10: 20
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Forest Quake
+    nameVietnamese: "\u0110\u1ECBa M\u1ED9c Ch\u1EA5n"
+    icon: {fileID: 21300000, guid: 9423f42578bc9c74db58f6436e191d49, type: 3}
+    element: 2
+    unlockLevel: 7
+    maxDamageAtLevel10: 25
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.

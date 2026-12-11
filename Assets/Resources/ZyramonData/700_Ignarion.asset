@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 616037f0f927ecf44a38e9abc4778ceb, type: 3}
+  m_Name: 700_Ignarion
+  m_EditorClassIdentifier: Assembly-CSharp::Zyramon.Data.ZyramonSpeciesData
+  speciesId: ignarion
+  displayName: Ignarion
+  vietnameseAnimal: "Ph\u01B0\u1EE3ng ho\xE0ng"
+  element: 0
+  role: 0
+  legendary: 1
+  avatarSprite: {fileID: 21300000, guid: ddf4ddc45b5cb724e96a8806d234733d, type: 3}
+  playerSprite: {fileID: 21300000, guid: 49381f6ff73ca1246afc8715e53f9df0, type: 3}
+  enemySprite: {fileID: 21300000, guid: 7426b85ae989cbe4dbd496b12fcbfbcd, type: 3}
+  maxHPAtLevel10: 195
+  skills:
+  - nameEnglish: Peck
+    nameVietnamese: "M\u1ED5"
+    icon: {fileID: 21300000, guid: 3f8ec1e6bb337ec4cadeea1a92bf572b, type: 3}
+    element: 3
+    unlockLevel: 1
+    maxDamageAtLevel10: 25
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Ember
+    nameVietnamese: "Tia L\u1EEDa"
+    icon: {fileID: 21300000, guid: 173d40478ea68de4c851744c226d8f09, type: 3}
+    element: 0
+    unlockLevel: 2
+    maxDamageAtLevel10: 30
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Phoenix Blaze
+    nameVietnamese: "Ph\u01B0\u1EE3ng Vi\xEAm"
+    icon: {fileID: 21300000, guid: c90381a327e23b14385e80fc5d3f8286, type: 3}
+    element: 0
+    unlockLevel: 4
+    maxDamageAtLevel10: 37
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Heavenly Inferno
+    nameVietnamese: "Thi\xEAn H\u1ECFa"
+    icon: {fileID: 21300000, guid: b8bfad4141d99e444974d54f263da75c, type: 3}
+    element: 0
+    unlockLevel: 7
+    maxDamageAtLevel10: 46
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.

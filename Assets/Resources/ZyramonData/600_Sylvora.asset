@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 616037f0f927ecf44a38e9abc4778ceb, type: 3}
+  m_Name: 600_Sylvora
+  m_EditorClassIdentifier: Assembly-CSharp::Zyramon.Data.ZyramonSpeciesData
+  speciesId: sylvora
+  displayName: Sylvora
+  vietnameseAnimal: Sao la
+  element: 2
+  role: 1
+  legendary: 1
+  avatarSprite: {fileID: 21300000, guid: d550bf85deeef7c469f6dfd4c3b4acb5, type: 3}
+  playerSprite: {fileID: 21300000, guid: 2d397dce900b8f44ca99b23dd2a6b10a, type: 3}
+  enemySprite: {fileID: 21300000, guid: a52740eb1ae1e474a9c65887b5d404d8, type: 3}
+  maxHPAtLevel10: 205
+  skills:
+  - nameEnglish: Tackle
+    nameVietnamese: "H\xFAc"
+    icon: {fileID: 21300000, guid: db86673f1071da84db37a6e2388a95e9, type: 3}
+    element: 3
+    unlockLevel: 1
+    maxDamageAtLevel10: 21
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Thorn Shot
+    nameVietnamese: "Gai Nh\u1ECDn"
+    icon: {fileID: 21300000, guid: d8eb4df33abbdff4eb5c4052f3b8bc8f, type: 3}
+    element: 2
+    unlockLevel: 2
+    maxDamageAtLevel10: 25
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Spirit Forest
+    nameVietnamese: "Linh M\u1ED9c"
+    icon: {fileID: 21300000, guid: b81e37dd2069a4c4baa819cd2bcc8cac, type: 3}
+    element: 2
+    unlockLevel: 4
+    maxDamageAtLevel10: 30
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Nature's Wrath
+    nameVietnamese: "Thi\xEAn Nhi\xEAn Th\u1ECBnh N\u1ED9"
+    icon: {fileID: 21300000, guid: dc000ba294956474cb793685447f58fc, type: 3}
+    element: 2
+    unlockLevel: 7
+    maxDamageAtLevel10: 38
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a98ac7b8f24717f4185d7adb7c2c8ade, type: 3}
+  m_Name: BattleEncounter
+  m_EditorClassIdentifier: Assembly-CSharp::BattleEncounterData
+  player:
+    species: {fileID: 11400000, guid: 8dd0036c204cd064abb43a842808f1e3, type: 2}
+    initialLevel: 5
+    ownershipId: tutorial_player_01
+  playerReserve01:
+    species: {fileID: 11400000, guid: 43917f7ae02835b49966c2a5f2e5eb0d, type: 2}
+    initialLevel: 7
+    ownershipId: tutorial_player_02
+  playerReserve02:
+    species: {fileID: 0}
+    initialLevel: 1
+    ownershipId: 
+  enemy:
+    species: {fileID: 11400000, guid: 8d193ab79bca79746aa1581497c74eff, type: 2}
+    initialLevel: 6
+    ownershipId: 
+  enemyReserve01:
+    species: {fileID: 0}
+    initialLevel: 1
+    ownershipId: 
+  enemyReserve02:
+    species: {fileID: 0}
+    initialLevel: 1
+    ownershipId: 
+  bgA: {fileID: 21300000, guid: 626d21fbc5f0adc44917ac08c8ce63a6, type: 3}
+  bgB: {fileID: 0}

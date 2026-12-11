@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 616037f0f927ecf44a38e9abc4778ceb, type: 3}
+  m_Name: 73_Tigron
+  m_EditorClassIdentifier: Assembly-CSharp::Zyramon.Data.ZyramonSpeciesData
+  speciesId: tigron
+  displayName: Tigron
+  vietnameseAnimal: "H\u1ED5"
+  element: 0
+  role: 0
+  legendary: 0
+  avatarSprite: {fileID: 21300000, guid: e439f9a633e7bcb4a914dfffb9a325d0, type: 3}
+  playerSprite: {fileID: 21300000, guid: 3738678f3ebbf3c4692c8f1a8ae22604, type: 3}
+  enemySprite: {fileID: 21300000, guid: e0ad9ea554819db4384724903be18139, type: 3}
+  maxHPAtLevel10: 115
+  skills:
+  - nameEnglish: Scratch
+    nameVietnamese: "C\xE0o"
+    icon: {fileID: 21300000, guid: cfc941b373d17264697967a57c2e5aaa, type: 3}
+    element: 3
+    unlockLevel: 1
+    maxDamageAtLevel10: 22
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Burning Coal
+    nameVietnamese: "Than H\u1ED3ng"
+    icon: {fileID: 21300000, guid: 467938d8ca7577f4e8d48906bcbfce4c, type: 3}
+    element: 0
+    unlockLevel: 2
+    maxDamageAtLevel10: 26
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Tiger Fury
+    nameVietnamese: "Cu\u1ED3ng H\u1ED5"
+    icon: {fileID: 21300000, guid: 98e2e0599221d784ea286ec5a2ac7e39, type: 3}
+    element: 0
+    unlockLevel: 4
+    maxDamageAtLevel10: 0
+    effect: 1
+    effectPercent: 25
+    effectDescription: Next damaging attack +25% damage. Not stackable.
+  - nameEnglish: Inferno Fang
+    nameVietnamese: "H\u1ED5 Di\u1EC7m Tr\u1EA3o"
+    icon: {fileID: 21300000, guid: 98e2e0599221d784ea286ec5a2ac7e39, type: 3}
+    element: 0
+    unlockLevel: 7
+    maxDamageAtLevel10: 37
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.

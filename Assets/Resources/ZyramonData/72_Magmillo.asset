@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 616037f0f927ecf44a38e9abc4778ceb, type: 3}
+  m_Name: 72_Magmillo
+  m_EditorClassIdentifier: Assembly-CSharp::Zyramon.Data.ZyramonSpeciesData
+  speciesId: magmillo
+  displayName: Magmillo
+  vietnameseAnimal: "T\xEA t\xEA"
+  element: 0
+  role: 2
+  legendary: 0
+  avatarSprite: {fileID: 21300000, guid: 7251efb6336cde94a83d157e444cd1bb, type: 3}
+  playerSprite: {fileID: 21300000, guid: f7420e3170a6e22438b4d015a7388af9, type: 3}
+  enemySprite: {fileID: 21300000, guid: f846cffcf8c034d4d92090f97b29a86e, type: 3}
+  maxHPAtLevel10: 170
+  skills:
+  - nameEnglish: Tail Whip
+    nameVietnamese: "Qu\u1EA5t \u0110u\xF4i"
+    icon: {fileID: 21300000, guid: 2059270c7493d9b45b91dd275b5a3bed, type: 3}
+    element: 3
+    unlockLevel: 1
+    maxDamageAtLevel10: 14
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Heat Wave
+    nameVietnamese: "H\u01A1i N\xF3ng"
+    icon: {fileID: 21300000, guid: a3c6cffa263c7b04b845ea81b3e2e3b2, type: 3}
+    element: 0
+    unlockLevel: 2
+    maxDamageAtLevel10: 17
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Magma Armor
+    nameVietnamese: "Gi\xE1p Nham"
+    icon: {fileID: 21300000, guid: 095e3cfee26e84e458a2a471d837d13a, type: 3}
+    element: 0
+    unlockLevel: 4
+    maxDamageAtLevel10: 20
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Lava Roll
+    nameVietnamese: "L\u0103n Dung Nham"
+    icon: {fileID: 21300000, guid: cc7a34cd36b1abe4fb0bd8c19b98e8b0, type: 3}
+    element: 0
+    unlockLevel: 7
+    maxDamageAtLevel10: 26
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.

@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 616037f0f927ecf44a38e9abc4778ceb, type: 3}
+  m_Name: 52_Buffaloam
+  m_EditorClassIdentifier: Assembly-CSharp::Zyramon.Data.ZyramonSpeciesData
+  speciesId: buffaloam
+  displayName: Buffaloam
+  vietnameseAnimal: "Tr\xE2u n\u01B0\u1EDBc"
+  element: 1
+  role: 2
+  legendary: 0
+  avatarSprite: {fileID: 21300000, guid: 1976baa74dcd01141a5a7aef633aa937, type: 3}
+  playerSprite: {fileID: 21300000, guid: 621194e64b4eb344cb7804014e514739, type: 3}
+  enemySprite: {fileID: 21300000, guid: 691a16e9cacc3f942ab9f26f1be117dc, type: 3}
+  maxHPAtLevel10: 175
+  skills:
+  - nameEnglish: Tackle
+    nameVietnamese: "H\xFAc"
+    icon: {fileID: 21300000, guid: db86673f1071da84db37a6e2388a95e9, type: 3}
+    element: 3
+    unlockLevel: 1
+    maxDamageAtLevel10: 15
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Wave Splash
+    nameVietnamese: "S\xF3ng V\u1ED7"
+    icon: {fileID: 21300000, guid: 5cc988529399b5e43a114177b5636dec, type: 3}
+    element: 1
+    unlockLevel: 2
+    maxDamageAtLevel10: 18
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
+  - nameEnglish: Water Pressure
+    nameVietnamese: "\xC1p L\u1EF1c N\u01B0\u1EDBc"
+    icon: {fileID: 21300000, guid: 1252ab7c6fc958e438a2830585a0bf58, type: 3}
+    element: 1
+    unlockLevel: 4
+    maxDamageAtLevel10: 0
+    effect: 2
+    effectPercent: 25
+    effectDescription: Immediately reduce CURRENT active opponent's damage by 25%.
+      Does not affect reserves. Duration to be implemented in battle logic.
+  - nameEnglish: Aqua Charge
+    nameVietnamese: "Th\u1EE7y Ng\u01B0u Xung K\xEDch"
+    icon: {fileID: 21300000, guid: 52365af2f2f85754b86c7f6316b26c33, type: 3}
+    element: 1
+    unlockLevel: 7
+    maxDamageAtLevel10: 27
+    effect: 0
+    effectPercent: 0
+    effectDescription: Direct damage, scaled by level.
